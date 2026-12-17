@@ -1,4 +1,4 @@
-FROM registry.redhat.io/openshift4/ose-cli-rhel9@sha256:5583fae247fc1cd3526def56e33735b93155b7079f26618f17e260bac78321a3
+FROM registry.redhat.io/openshift4/ose-cli-rhel9@sha256:5a237947139fa91d0bf0dc4367e497c70c90f8163e214ba48cd719cb2f93e53b
 
 WORKDIR /app
 COPY --chown=1001:0 ./ ./
